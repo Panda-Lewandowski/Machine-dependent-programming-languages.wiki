@@ -1,1 +1,6 @@
-# Tasks for course "Machine dependent programming languages"
+# Usings
+## Books
+* ...
+## Sites
+* <a href="asmworld.ru/spravochnik-komand/">asmworld.ru</a>
+ ## Other
